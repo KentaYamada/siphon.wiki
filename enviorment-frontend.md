@@ -34,6 +34,7 @@ npm install --save axios
 ### ライブラリ読み込み
 ```
 main.js
+
 import Vue from "vue";
 import Buefy from "buefy";
 import App from './App';
