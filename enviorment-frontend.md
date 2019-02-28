@@ -5,9 +5,10 @@
     - Bulma
     - Fontawesome5
 - JavaScript
-    - Vue.js
+    - Vue
     - Buefy
     - axios
+    - lodash
 
 ### 事前準備
 node/npmがインストールされていること(nodebrewなどのnodeバージョン管理推奨)
