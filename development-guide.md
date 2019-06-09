@@ -6,6 +6,9 @@ http://flask.pocoo.org/
 ### Flask-JWT
 https://pythonhosted.org/Flask-JWT/
 
+### Flask-JWT extended
+https://flask-jwt-extended.readthedocs.io/en/latest/
+
 ### Psycopg2
 http://initd.org/psycopg/docs/
 
